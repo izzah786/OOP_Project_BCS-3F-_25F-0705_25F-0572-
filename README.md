@@ -3,8 +3,11 @@
 A console-based detective game written in C++ and built around Object-Oriented Programming principles.
 
 > **Course:** CL1004 - Object Oriented Programming
-> **Section:** CS/SE - 3D | **Semester:** Fall 2026
+> 
+> **Section:** CS-3D | **Semester:** Fall 2026
+> 
 > **Authors:** Izzah Inayat (25F-0705), Ahmad Raza Khan (25F-0572)
+> 
 > **Lab Instructor:** Mr.Shahzad Tanveer
 
 ---
