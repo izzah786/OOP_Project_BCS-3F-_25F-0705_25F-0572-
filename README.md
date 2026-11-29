@@ -4,19 +4,30 @@ Console detective game for CL1004 – Object Oriented Programming (Fall 2026).
 
 ## Team
 | Name | Roll Number | Work |
+
 | Izzah Inayat | 25F-0705 | Modules 2, 3 (Suspect hierarchy, PA diamond), 6, 10, 11 (friend class), 12, 13 and 14 |
+
 | Ahmad Raza Khan | 25F-0572 | Modules 1, 3 (Character, Victim, Detective), 4, 5, 7, 8, 9, 11 (Tile, TileRack, Scrabble operators) and the data files |
 
 ## Files
 | File | Purpose |
+
 | `heist.h` | Declarations: structs, enums, exceptions, `DynamicArray<T>`, all classes |
+
 | `heist.cpp` | Definitions of everything in `heist.h` |
+
 | `main.cpp` | Driver: Main Menu, game loop, catches every `GameException` |
+
 | `clue.txt` | Culprit profiles: `Culprit_Role|Word_1|Word_2` |
+
 | `locations.txt` | 7 locations with Word 1 position + letter for every profile |
+
 | `characters.txt` | 8 people with Word 2 position + letter for every profile |
+
 | `rules.txt` | Max turns, starting credibility, penalties, win/lose conditions |
+
 | `leaderboard.txt` | Saved results (appended after every game) |
+
 | `about.txt` | Team and game information |
 
 ## Build / Run (Visual Studio 2022)
